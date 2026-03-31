@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="description"
+        content="Deformable Neural Radiance Fields creates free-viewpoint portraits (nerfies) from casually captured videos.">
+  <meta name="keywords" content="Nerfies, D-NeRF, NeRF">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Can Natural Image Autoencoders Compactly Tokenize fMRI Volumes for Long-Range Dynamics Modeling?</title>
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-PYVRSFMDRL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
+
+    gtag('config', 'G-PYVRSFMDRL');
+  </script> -->
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+  <style>
+    .seed-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-top: 1rem;
+    }
+
+    .seed-tab-button {
+      border: 2px solid #dbdbdb;
+      background: #ffffff;
+      color: #363636;
+      border-radius: 999px;
+      padding: 0.5rem 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .seed-tab-button.is-active {
+      border-color: #3273dc;
+      background: #3273dc;
+      color: #ffffff;
+    }
+
+    .seed-panel {
+      display: none;
+      margin-top: 1.25rem;
+    }
+
+    .seed-panel.is-active {
+      display: block;
+    }
+  </style>
+  <link rel="icon" href="./static/images/mind_logo_cut.png">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script src="./static/js/bulma-carousel.min.js"></script>
+  <script src="./static/js/bulma-slider.min.js"></script>
+  <script src="./static/js/index.js"></script>
+</head>
+<body>
+
+
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title">Can Natural Image Autoencoders Compactly Tokenize fMRI Volumes for Long-Range Dynamics Modeling?</h1>
+          <p class="subtitle is-4" style="margin-top: 0.5rem; margin-bottom: 0.75rem;"><strong>CVPR 2026</strong></p>
+          <div class="is-size-5 publication-authors">
+            <span class="author-block">
+              Peter Yongho Kim<sup>1*</sup>,</span>
+            <span class="author-block">
+              Juhyeon Park<sup>1*</sup>,</span>
+            <span class="author-block">
+              Jungwoo Park<sup>1</sup>,
+            </span>
+            <br>
+            <span class="author-block">
+              Jubin Choi<sup>1</sup>,
+            </span>
+            <span class="author-block">
+              Jungwoo Seo<sup>1</sup>,
+            </span>
+            <span class="author-block">
+              Jiook Cha<sup>1</sup>,
+            </span>
+            <span class="author-block">
+              Taesup Moon<sup>1&dagger;</sup>
+            </span>
+          </div>
+
+          <div class="is-size-5 publication-authors">
+            <span class="author-block"><sup>1</sup>Seoul National University</span>
+          </div>
+          <div class="is-size-6 publication-authors" style="margin-top: 0.25rem;">
+            <span class="author-block"><sup>*</sup>Equal contribution,</span>
+            <span class="author-block"><sup>&dagger;</sup>Corresponding author</span>
+          </div>
+
+          <div class="column has-text-centered">
+            <div class="publication-links">
+              <!-- PDF Link. -->
+              <!-- <span class="link-block">
+                <a href="https://arxiv.org/pdf/2011.12948"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fas fa-file-pdf"></i>
+                  </span>
+                  <span>Paper</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="https://arxiv.org/abs/2011.12948"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="ai ai-arxiv"></i>
+                  </span>
+                  <span>arXiv</span>
+                </a>
+              </span> -->
+              <!-- Code Link. -->
+              <span class="link-block">
+                <a href="https://github.com/beotborry/TABLeT"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fab fa-github"></i>
+                  </span>
+                  <span>Code</span>
+                  </a>
+              </span>
+              <!-- <span class="link-block">
+                <a href="https://arxiv.org/abs/2503.06437"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="ai ai-arxiv"></i>
+                  </span>
+                  <span>arXiv</span>
+                </a>
+              </span> -->
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hero is-light">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Tokenizing fMRI Volumes via Off-the-shelf Autoencoders</h2>
+      <div class="columns is-centered has-text-centered">
+        <div class="column">
+          <img src="./static/images/tablet_teaser.jpg" alt="Main Figure" style="max-width: 100%; height: auto;">
+          <p class="subtitle is-6 has-text-centered" style="margin-top: 1rem;">
+            We introduce <b>TABLeT</b>, a model that processes fMRI volumes tokenized with off-the-shelf 2D autoencoders. 
+            <br>
+            Even without medical fine-tuning, the off-the-shelf autoencoder is able to effectively tokenize fMRI volumes.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <!-- Abstract. -->
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            Modeling long-range spatiotemporal dynamics in functional Magnetic Resonance Imaging (fMRI) remains a key challenge due to the high dimensionality of the four-dimensional signals. 
+Prior voxel-based models, although demonstrating excellent performance and interpretation capabilities, are constrained by prohibitive memory demands and thus can only capture limited temporal windows. 
+          </p>
+          <p>
+          To address this, we propose TABLeT (Two-dimensionally Autoencoded Brain Latent Transformer), a novel approach that tokenizes fMRI volumes using a pre-trained 2D natural image autoencoder. 
+          Each 3D fMRI volume is compressed into a compact set of continuous tokens, enabling long-sequence modeling with a simple Transformer encoder with limited VRAM. 
+          </p>
+          <p>
+          Across large-scale benchmarks including the UK-Biobank (UKB), Human Connectome Project (HCP), and ADHD-200 datasets, TABLeT outperforms existing models in multiple tasks, while demonstrating substantial gains in computational and memory efficiency over the state-of-the-art voxel-based method given the same input. 
+Furthermore, we develop a self-supervised masked token modeling approach to pre-train TABLeT, which improves the model's performance for various downstream tasks.
+Our findings suggest a promising approach for scalable and interpretable spatiotemporal modeling of brain activity.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!--/ Abstract. -->
+</section>
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <!-- Motivation. -->
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Memory Bottleneck in voxel-based fMRI Modeling</h2>
+        <div class="content has-text-justified">
+          <p>
+            Existing approaches to fMRI analysis fall into two categories, each with significant limitations.
+            <strong>ROI-based methods</strong> parcellate the brain into regions of interest and compute functional connectivity matrices. While computationally efficient, they may lose fine-grained spatial information and their performance is dependent on the choice of ROI atlas.
+          </p>
+          <p>
+            <strong>Voxel-based methods</strong> (e.g., TFF, SwiFT) process raw 4D fMRI volumes directly, preserving spatial and temporal information. However, the massive scale of fMRI data imposes prohibitive memory demands, severely restricting the temporal "context length" that the model can process. This limits their ability to capture long-range temporal dynamics that unfold over tens of seconds.
+          </p>
+          <p>
+            TABLeT solves this issue by <strong>tokenizing</strong> fMRI volumes into a compact set of only 27 tokens (or even less!) per frame using an off-the-shelf 2D image autoencoder, enabling a simple Transformer to process extended sequences with limited VRAM by reducing memory consumption by over 7x than prior voxel-based methods.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!--/ Motivation. -->
+  </div>
+</section>
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <!-- Tokenization. -->
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Tokenization with a 2D Natural Image Autoencoder</h2>
+        <div class="content has-text-justified">
+          <p>
+            TABLeT uses the encoder from a frozen <strong>Deep Compression Autoencoder (DCAE)</strong>, pre-trained on natural images, to tokenize each 3D fMRI volume. Each volume is sliced along three axes (sagittal, coronal, axial), and each 2D slice is independently tokenized by the DCAE encoder. The resulting latent representations from all three axes are then aggregated according to their spatial positions, producing just <strong>27 compact tokens</strong> per fMRI frame.
+          </p>
+          <img src="./static/images/tablet_tokenization.jpg" alt="TABLeT architecture overview" style="max-width: 100%; height: auto; margin: 1rem 0;">
+          <p>
+            These tokens are fed into a lightweight Transformer encoder, enabling long-range spatiotemporal modeling with small memory and computation overhead. We name this method <b>TABLeT</b> (Two-dimensionally Autoencoded Brain Latent Transformer).
+          </p>
+        </div>
+        <img src="./static/images/tablet_architecture.jpg" alt="TABLeT tokenization process" style="max-width: 100%; height: auto;">
+      </div>
+    </div>
+    <!--/ Tokenization. -->
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <!-- Experimental Results. -->
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3 has-text-centered">Main Experimental Results</h2>
+        <div class="content has-text-justified">
+          <p>
+            Performance comparison on classification and regression tasks across three large-scale datasets. The best results are shown in <strong>bold</strong> and the second best are <u>underlined</u>. TABLeT shows strong against baselines despite using only 27 tokens per frame.
+          </p>
+        </div>
+
+        <!-- Table 1: UKB & ADHD-200 -->
+        <h3 class="title is-5 has-text-centered" style="margin-bottom: 0.5rem;">UKB &amp; ADHD-200</h3>
+        <div class="table-container" style="margin: 0 auto; overflow-x: auto;">
+          <table class="table is-fullwidth is-striped is-narrow">
+            <thead>
+              <tr>
+                <th rowspan="2">Method</th>
+                <th class="has-text-centered" colspan="3" style="border-bottom: none;">UKB Sex</th>
+                <th class="has-text-centered" colspan="3" style="border-bottom: none;">UKB Age</th>
+                <th class="has-text-centered" colspan="3" style="border-bottom: none;">ADHD Diagnosis</th>
+              </tr>
+              <tr>
+                <th class="has-text-centered">ACC</th>
+                <th class="has-text-centered">AUC</th>
+                <th class="has-text-centered">F1</th>
+                <th class="has-text-centered">MSE</th>
+                <th class="has-text-centered">MAE</th>
+                <th class="has-text-centered">&rho;</th>
+                <th class="has-text-centered">ACC</th>
+                <th class="has-text-centered">AUC</th>
+                <th class="has-text-centered">F1</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>XGBoost</td>
+                <td class="has-text-centered">84.1</td>
+                <td class="has-text-centered">0.916</td>
+                <td class="has-text-centered">0.830</td>
+                <td class="has-text-centered">0.698</td>
+                <td class="has-text-centered">0.686</td>
+                <td class="has-text-centered">0.553</td>
+                <td class="has-text-centered">62.3</td>
+                <td class="has-text-centered">0.650</td>
+                <td class="has-text-centered">0.555</td>
+              </tr>
+              <tr>
+                <td>BrainNetCNN</td>
+                <td class="has-text-centered">91.7</td>
+                <td class="has-text-centered">0.969</td>
+                <td class="has-text-centered">0.912</td>
+                <td class="has-text-centered">0.597</td>
+                <td class="has-text-centered">0.618</td>
+                <td class="has-text-centered">0.647</td>
+                <td class="has-text-centered">59.2</td>
+                <td class="has-text-centered">0.640</td>
+                <td class="has-text-centered">0.545</td>
+              </tr>
+              <tr>
+                <td>BNT</td>
+                <td class="has-text-centered">92.4</td>
+                <td class="has-text-centered">0.980</td>
+                <td class="has-text-centered">0.919</td>
+                <td class="has-text-centered">0.540</td>
+                <td class="has-text-centered">0.588</td>
+                <td class="has-text-centered">0.685</td>
+                <td class="has-text-centered">63.6</td>
+                <td class="has-text-centered">0.677</td>
+                <td class="has-text-centered">0.624</td>
+              </tr>
+              <tr>
+                <td>meanMLP</td>
+                <td class="has-text-centered">87.7</td>
+                <td class="has-text-centered">0.949</td>
+                <td class="has-text-centered">0.919</td>
+                <td class="has-text-centered">0.672</td>
+                <td class="has-text-centered">0.662</td>
+                <td class="has-text-centered">0.586</td>
+                <td class="has-text-centered">56.8</td>
+                <td class="has-text-centered">0.617</td>
+                <td class="has-text-centered">0.532</td>
+              </tr>
+              <tr>
+                <td>Brain-JEPA<sup>&dagger;</sup></td>
+                <td class="has-text-centered">86.8</td>
+                <td class="has-text-centered">0.943</td>
+                <td class="has-text-centered">0.862</td>
+                <td class="has-text-centered">0.688</td>
+                <td class="has-text-centered">0.669</td>
+                <td class="has-text-centered">0.574</td>
+                <td class="has-text-centered">&ndash;</td>
+                <td class="has-text-centered">&ndash;</td>
+                <td class="has-text-centered">&ndash;</td>
+              </tr>
+              <tr style="border-top: 2px solid #b5b5b5;">
+                <td>TFF (<i>T</i>=20)</td>
+                <td class="has-text-centered"><strong>98.3</strong></td>
+                <td class="has-text-centered"><u>0.998</u></td>
+                <td class="has-text-centered"><strong>0.982</strong></td>
+                <td class="has-text-centered">0.440</td>
+                <td class="has-text-centered">0.525</td>
+                <td class="has-text-centered">0.760</td>
+                <td class="has-text-centered">63.3</td>
+                <td class="has-text-centered">0.700</td>
+                <td class="has-text-centered">0.608</td>
+              </tr>
+              <tr>
+                <td>SwiFT (<i>T</i>=20)</td>
+                <td class="has-text-centered">97.4</td>
+                <td class="has-text-centered"><u>0.998</u></td>
+                <td class="has-text-centered">0.972</td>
+                <td class="has-text-centered">0.366</td>
+                <td class="has-text-centered">0.480</td>
+                <td class="has-text-centered">0.800</td>
+                <td class="has-text-centered">63.3</td>
+                <td class="has-text-centered">0.693</td>
+                <td class="has-text-centered">0.623</td>
+              </tr>
+              <tr>
+                <td>SwiFT (<i>T</i>=50)</td>
+                <td class="has-text-centered"><u>98.1</u></td>
+                <td class="has-text-centered"><strong>0.999</strong></td>
+                <td class="has-text-centered"><u>0.980</u></td>
+                <td class="has-text-centered"><u>0.364</u></td>
+                <td class="has-text-centered"><u>0.477</u></td>
+                <td class="has-text-centered"><u>0.802</u></td>
+                <td class="has-text-centered"><u>63.9</u></td>
+                <td class="has-text-centered"><u>0.701</u></td>
+                <td class="has-text-centered"><u>0.627</u></td>
+              </tr>
+              <tr style="border-top: 2px solid #b5b5b5;">
+                <td><strong>TABLeT (<i>T</i>=256)</strong></td>
+                <td class="has-text-centered">97.7</td>
+                <td class="has-text-centered"><u>0.998</u></td>
+                <td class="has-text-centered">0.976</td>
+                <td class="has-text-centered"><strong>0.340</strong></td>
+                <td class="has-text-centered"><strong>0.466</strong></td>
+                <td class="has-text-centered"><strong>0.814</strong></td>
+                <td class="has-text-centered"><strong>65.8</strong></td>
+                <td class="has-text-centered"><strong>0.729</strong></td>
+                <td class="has-text-centered"><strong>0.630</strong></td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="is-size-7" style="margin-top: 0.25rem;"><sup>&dagger;</sup>Since the ADHD-200 dataset contains fMRI data with varying repetition time (TR) values and fewer than 160 frames, the default Brain-JEPA model was not applicable.</p>
+        </div>
+
+        <!-- Table 2: HCP -->
+        <h3 class="title is-5 has-text-centered" style="margin-top: 2rem; margin-bottom: 0.5rem;">HCP</h3>
+        <div class="table-container" style="margin: 0 auto; overflow-x: auto;">
+          <table class="table is-fullwidth is-striped is-narrow">
+            <thead>
+              <tr>
+                <th rowspan="2">Method</th>
+                <th class="has-text-centered" colspan="3" style="border-bottom: none;">Sex</th>
+                <th class="has-text-centered" colspan="3" style="border-bottom: none;">Age</th>
+                <th class="has-text-centered" colspan="3" style="border-bottom: none;">Intelligence</th>
+              </tr>
+              <tr>
+                <th class="has-text-centered">ACC</th>
+                <th class="has-text-centered">AUC</th>
+                <th class="has-text-centered">F1</th>
+                <th class="has-text-centered">MSE</th>
+                <th class="has-text-centered">MAE</th>
+                <th class="has-text-centered">&rho;</th>
+                <th class="has-text-centered">MSE</th>
+                <th class="has-text-centered">MAE</th>
+                <th class="has-text-centered">&rho;</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>XGBoost</td>
+                <td class="has-text-centered">82.2</td>
+                <td class="has-text-centered">0.890</td>
+                <td class="has-text-centered">0.837</td>
+                <td class="has-text-centered">0.859</td>
+                <td class="has-text-centered">0.769</td>
+                <td class="has-text-centered">0.296</td>
+                <td class="has-text-centered">0.908</td>
+                <td class="has-text-centered">0.779</td>
+                <td class="has-text-centered">0.292</td>
+              </tr>
+              <tr>
+                <td>BrainNetCNN</td>
+                <td class="has-text-centered">86.3</td>
+                <td class="has-text-centered">0.937</td>
+                <td class="has-text-centered">0.866</td>
+                <td class="has-text-centered">0.847</td>
+                <td class="has-text-centered">0.749</td>
+                <td class="has-text-centered">0.372</td>
+                <td class="has-text-centered">0.967</td>
+                <td class="has-text-centered">0.788</td>
+                <td class="has-text-centered">0.286</td>
+              </tr>
+              <tr>
+                <td>BNT</td>
+                <td class="has-text-centered">86.3</td>
+                <td class="has-text-centered">0.935</td>
+                <td class="has-text-centered">0.872</td>
+                <td class="has-text-centered">0.794</td>
+                <td class="has-text-centered">0.719</td>
+                <td class="has-text-centered">0.444</td>
+                <td class="has-text-centered">0.920</td>
+                <td class="has-text-centered">0.778</td>
+                <td class="has-text-centered">0.318</td>
+              </tr>
+              <tr>
+                <td>meanMLP</td>
+                <td class="has-text-centered">84.5</td>
+                <td class="has-text-centered">0.915</td>
+                <td class="has-text-centered">0.855</td>
+                <td class="has-text-centered">0.846</td>
+                <td class="has-text-centered">0.751</td>
+                <td class="has-text-centered">0.370</td>
+                <td class="has-text-centered">0.887</td>
+                <td class="has-text-centered">0.767</td>
+                <td class="has-text-centered">0.340</td>
+              </tr>
+              <tr>
+                <td>Brain-JEPA</td>
+                <td class="has-text-centered">73.9</td>
+                <td class="has-text-centered">0.809</td>
+                <td class="has-text-centered">0.761</td>
+                <td class="has-text-centered">0.814</td>
+                <td class="has-text-centered">0.746</td>
+                <td class="has-text-centered">0.369</td>
+                <td class="has-text-centered">0.959</td>
+                <td class="has-text-centered">0.799</td>
+                <td class="has-text-centered">0.171</td>
+              </tr>
+              <tr style="border-top: 2px solid #b5b5b5;">
+                <td>TFF (<i>T</i>=20)</td>
+                <td class="has-text-centered">88.1</td>
+                <td class="has-text-centered">0.937</td>
+                <td class="has-text-centered">0.892</td>
+                <td class="has-text-centered">0.888</td>
+                <td class="has-text-centered">0.779</td>
+                <td class="has-text-centered">0.246</td>
+                <td class="has-text-centered">0.898</td>
+                <td class="has-text-centered">0.767</td>
+                <td class="has-text-centered">0.312</td>
+              </tr>
+              <tr>
+                <td>SwiFT (<i>T</i>=20)</td>
+                <td class="has-text-centered"><u>93.1</u></td>
+                <td class="has-text-centered"><u>0.978</u></td>
+                <td class="has-text-centered"><u>0.937</u></td>
+                <td class="has-text-centered">0.776</td>
+                <td class="has-text-centered">0.719</td>
+                <td class="has-text-centered">0.450</td>
+                <td class="has-text-centered">0.940</td>
+                <td class="has-text-centered">0.782</td>
+                <td class="has-text-centered">0.297</td>
+              </tr>
+              <tr>
+                <td>SwiFT (<i>T</i>=50)</td>
+                <td class="has-text-centered">92.2</td>
+                <td class="has-text-centered">0.972</td>
+                <td class="has-text-centered">0.929</td>
+                <td class="has-text-centered"><strong>0.764</strong></td>
+                <td class="has-text-centered"><strong>0.699</strong></td>
+                <td class="has-text-centered"><u>0.460</u></td>
+                <td class="has-text-centered"><u>0.865</u></td>
+                <td class="has-text-centered"><u>0.758</u></td>
+                <td class="has-text-centered"><u>0.354</u></td>
+              </tr>
+              <tr style="border-top: 2px solid #b5b5b5;">
+                <td><strong>TABLeT (<i>T</i>=256)</strong></td>
+                <td class="has-text-centered"><strong>93.8</strong></td>
+                <td class="has-text-centered"><strong>0.987</strong></td>
+                <td class="has-text-centered"><strong>0.943</strong></td>
+                <td class="has-text-centered"><u>0.773</u></td>
+                <td class="has-text-centered"><u>0.705</u></td>
+                <td class="has-text-centered"><strong>0.473</strong></td>
+                <td class="has-text-centered"><strong>0.835</strong></td>
+                <td class="has-text-centered"><strong>0.741</strong></td>
+                <td class="has-text-centered"><strong>0.392</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </div>
+    <!--/ Experimental Results. -->
+  </div>
+</section>
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <!-- Memory and Computational Efficiency. -->
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3 has-text-centered">Memory and Computational Efficiency</h2>
+        <div class="content has-text-justified">
+          <p>
+            We compare the memory and computational efficiency of TABLeT and SwiFT on a single GPU. SwiFT can only run up to <i>T</i>=50 before running out of memory. At <i>T</i>=50, TABLeT is <strong>7.33x more memory efficient</strong> and <strong>3.80x faster</strong> in training time. With a similar memory budget (~30GB), the temporal window can be extended nearly tenfold: from <i>T</i>=40 for SwiFT to <i>T</i>=384 for TABLeT.
+          </p>
+        </div>
+        <div class="columns is-centered" style="margin-top: 1rem;">
+          <div class="column is-half has-text-centered">
+            <img src="./static/images/memory comparison fig.jpg" alt="Peak memory allocation comparison between TABLeT and SwiFT" style="max-width: 100%; height: auto;">
+            <p class="is-size-6" style="margin-top: 0.5rem;">(a) Peak memory allocation</p>
+          </div>
+          <div class="column is-half has-text-centered">
+            <img src="./static/images/time comparison fig.jpg" alt="Training time per epoch comparison between TABLeT and SwiFT" style="max-width: 100%; height: auto;">
+            <p class="is-size-6" style="margin-top: 0.5rem;">(b) Training time per epoch</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--/ Memory and Computational Efficiency. -->
+  </div>
+</section>
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <!-- 2D vs 3D DCAE. -->
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3 has-text-centered">Is it Okay to Use Off-the-shelf Autoencoders?</h2>
+        <div class="content has-text-justified">
+          <p>
+            A key finding of our work is that an off-the-shelf <strong>2D DCAE pre-trained on natural images</strong> performs comparably, or even better than a <strong>3D DCAE trained directly on fMRI data</strong> in terms of both reconstruction quality (information preservation) and downstream task performance.
+          </p>
+          <p>
+            This suggests that a 2D DCAE, pre-trained on massive, diverse natural image datasets, learns highly robust and general-purpose low-level feature extractors that generalize well to medical images without any domain-specific fine-tuning. That is why we chose to use the off-the-shelf 2D DCAE for tokenization in TABLeT, instead of training a custom 3D DCAE on fMRI data.
+          </p>
+        </div>
+        <div class="has-text-centered">
+          <img src="./static/images/recon.jpg" alt="Reconstruction comparison between 3D DCAE and 2D DCAE" style="max-width: 90%; height: auto;">
+        </div>
+      </div>
+    </div>
+    <!--/ 2D vs 3D DCAE. -->
+  </div>
+</section>
+
+<!-- <section class="section" id="BibTeX">
+  <div class="container is-max-desktop content">
+    <h2 class="title">BibTeX</h2>
+    <pre><code>@article{park2021nerfies,
+  author    = {Park, Keunhong and Sinha, Utkarsh and Barron, Jonathan T. and Bouaziz, Sofien and Goldman, Dan B and Seitz, Steven M. and Martin-Brualla, Ricardo},
+  title     = {Nerfies: Deformable Neural Radiance Fields},
+  journal   = {ICCV},
+  year      = {2021},
+}</code></pre>
+  </div>
+</section> -->
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+          <p>
+            This website is licensed under a <a rel="license"
+                                                href="http://creativecommons.org/licenses/by-sa/4.0/">Creative
+            Commons Attribution-ShareAlike 4.0 International License</a>.
+          </p>
+          <p>
+            This website was built using code from the
+            <a href="https://github.com/nerfies/nerfies.github.io">Nerfies website</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    var tabGroups = document.querySelectorAll('.seed-tab-group');
+
+    if (!tabGroups.length) {
+      return;
+    }
+
+    tabGroups.forEach(function(group) {
+      var tabButtons = group.querySelectorAll('.seed-tab-button');
+      var panels = group.querySelectorAll('.seed-panel');
+
+      tabButtons.forEach(function(button) {
+        button.addEventListener('click', function() {
+          var targetId = button.getAttribute('data-seed-target');
+          var targetPanel = group.querySelector('#' + targetId);
+
+          tabButtons.forEach(function(btn) {
+            btn.classList.remove('is-active');
+            btn.setAttribute('aria-selected', 'false');
+          });
+
+          panels.forEach(function(panel) {
+            panel.classList.remove('is-active');
+          });
+
+          button.classList.add('is-active');
+          button.setAttribute('aria-selected', 'true');
+
+          if (targetPanel) {
+            targetPanel.classList.add('is-active');
+          }
+        });
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
